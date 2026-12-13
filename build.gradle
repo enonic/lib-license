@@ -6,6 +6,10 @@ plugins {
     id 'com.enonic.xp.base'
 }
 
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 repositories {
     mavenCentral()
     xp.enonicRepo('dev')
